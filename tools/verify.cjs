@@ -1,0 +1,28 @@
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const {pathToFileURL}=require('node:url');
+const {resolve}=require('node:path');
+const args=process.env.CHROMIUM_DIR ? ['--no-sandbox','--disable-dev-shm-usage'] : [];
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_DIR||undefined,args});
+ try{
+ const p=await browser.newPage({viewport:{width:880,height:850}});
+ const root=process.env.WINDOWLIGHT_ROOT||resolve(__dirname,'..');
+ const go=(slug)=>p.goto(pathToFileURL(resolve(root,slug,'index.html')).href);
+ const errs=[]; p.on('pageerror',e=>errs.push(e.message));
+ await go('quiet-hours'); const q=p.getByRole('slider');
+ await q.press('Home');assert.equal(await p.locator('.scene').getAttribute('data-closed'),'0');
+ await q.press('End');assert.equal(await p.locator('#start').textContent(),'02:00');assert.equal(await p.locator('.scene').getAttribute('data-closed'),'20');
+ await p.getByRole('button',{name:'Undo'}).click();assert.equal(await p.locator('#start').textContent(),'18:00');
+ await p.locator('.scene image').evaluate(async e=>{const i=new Image();i.src=e.getAttribute('href');await i.decode();if(i.naturalWidth!==1180)throw Error('Artwork missing')});
+ const box=await q.boundingBox(); const y=box.y+box.height/2;
+ async function drag(a,b){await p.mouse.move(box.x+box.width*a,y);await p.mouse.down();await p.mouse.move(box.x+box.width*b,y,{steps:10});await p.mouse.up();}
+ await drag(.04,.80);const mid=+await q.inputValue();assert(mid>=10);await drag(.80,.22);assert(+await q.inputValue()<mid);
+ const saved=await q.inputValue();await q.dispatchEvent('pointerdown',{pointerId:20});await q.evaluate(e=>{e.value=16;e.dispatchEvent(new Event('input',{bubbles:true}));});await q.dispatchEvent('pointercancel',{pointerId:20});assert.equal(await q.inputValue(),saved);
+ await go('lantern-channel');const email=p.getByRole('checkbox',{name:'Email'}),push=p.getByRole('checkbox',{name:'Push'}),sms=p.getByRole('checkbox',{name:'SMS'});
+ assert(await email.isChecked());assert(!(await push.isChecked()));await push.press('Space');await sms.press('Space');assert.deepEqual(await p.locator('form').evaluate(f=>new FormData(f).getAll('channel')),['email','push','sms']);await push.press('Space');assert.deepEqual(await p.locator('form').evaluate(f=>new FormData(f).getAll('channel')),['email','sms']);await p.getByRole('button',{name:'Reset'}).click();assert.deepEqual(await p.locator('form').evaluate(f=>new FormData(f).getAll('channel')),['email']);
+ await go('door-note');const door=p.locator('#door'),note=p.locator('#note');assert(!(await note.isVisible()));await door.press('Enter');assert(await note.isVisible());assert(await p.locator('#note-title').evaluate(n=>n===document.activeElement));await p.keyboard.press('Escape');assert(!(await note.isVisible()));assert(await door.evaluate(n=>n===document.activeElement));await door.click();await p.getByRole('button',{name:'Close note'}).click();assert.equal(await door.getAttribute('aria-expanded'),'false');
+ for(const width of [320,390]){await p.setViewportSize({width,height:780});await p.emulateMedia({reducedMotion:'reduce'});for(const slug of ['quiet-hours','lantern-channel','door-note']){await go(slug);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+slug+' @ '+width);}}
+ assert.deepEqual(errs,[]);console.log('Verified Quiet Hours, Lantern Channels and Door Note in Chromium, including reverse, reset, keyboard, cancellation, focus and both mobile widths.');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
