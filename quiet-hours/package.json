@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/windowlight-quiet-hours",
+  "version": "0.1.0",
+  "description": "Quiet Hours standalone Windowlight preview",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "quiet-hours"
+  },
+  "files": [
+    "index.html",
+    "*.js",
+    "*.css",
+    "*.webp"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
