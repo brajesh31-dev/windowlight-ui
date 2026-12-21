@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/windowlight-lantern-channel",
+  "version": "0.1.0",
+  "description": "Lantern Channel standalone Windowlight preview",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "lantern-channel"
+  },
+  "files": [
+    "index.html",
+    "*.js",
+    "*.css",
+    "*.webp"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
