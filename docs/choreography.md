@@ -8,4 +8,6 @@ Windowlight uses warm lamplight, indigo shadows, and quiet metal or wood accents
 
 - **Hall Pass:** A native radio group selects a draft expiry using fixed sample issue time in UTC. The same ticket feeds out when duration increases and retracts when it decreases. Undo restores the exact value; reset restores 24 hours. No links or invitations are sent.
 
+- **Letter Slot:** The slot lifts on a file drag. It draws an envelope through the opening only on a valid selection; a blocked file shakes the brass mount and shows the reason. Remove and Undo update the actual local queue. The animation never claims an upload took place.
+
 Test at 320 and 390 pixels, desktop, keyboard, reversed actions, and reduced motion. Capture from the browser before calling anything live.
