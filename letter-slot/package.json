@@ -1,0 +1,9 @@
+{
+  "name":"@brajesh31-dev/windowlight-letter-slot",
+  "version":"0.1.0",
+  "description":"Standalone local attachment tray in a Windowlight door",
+  "license":"MIT",
+  "repository":{"type":"git","url":"https://github.com/brajesh31-dev/windowlight-ui.git","directory":"letter-slot"},
+  "files":["index.html","*.js","*.css","*.webp"],
+  "publishConfig":{"access":"public"}
+}
