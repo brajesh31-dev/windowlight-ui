@@ -1,0 +1,6 @@
+const form=document.querySelector('form'), output=document.querySelector('output'),sound=document.querySelector('#sound');let ctx=null,enabled=false;
+function update(){const chosen=new FormData(form).getAll('channel'); output.value=chosen.length?('Enabled: '+chosen.map(s=>({email:'Email',push:'Push',sms:'SMS'})[s]).join(', ')):'All channels quiet';}
+function cue(on){if(ctx?.state!=='running'||!enabled)return;const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='triangle';o.frequency.value=on?560:310;g.gain.setValueAtTime(.035,t);g.gain.exponentialRampToValueAtTime(.001,t+.085);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.09);}
+form.addEventListener('change',e=>{if(!e.target.matches('[name=channel]'))return;const lamp=e.target.parentElement.querySelector('.lamp');lamp.classList.remove('pulse');void lamp.offsetWidth;lamp.classList.add('pulse');cue(e.target.checked);update();});
+form.addEventListener('reset',()=>queueMicrotask(()=>{for(const lamp of form.querySelectorAll('.lamp'))lamp.classList.remove('pulse');update();}));
+sound.onclick=async()=>{if(enabled)enabled=false;else try{ctx??=new AudioContext();await ctx.resume();enabled=true}catch{}sound.setAttribute('aria-pressed',String(enabled));sound.textContent=enabled?'Sound on':'Sound off';};update();
