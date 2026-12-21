@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hall Pass / Windowlight UI</title><link rel="stylesheet" href="./hall-pass.css"><script defer src="./hall-pass.js"></script></head><body><main>
+<p class="eyebrow">WINDOWLIGHT UI / 04</p><h1>Hall Pass</h1><p>Preview when a guest invitation would expire before you send it.</p>
+<form><div class="desk"><fieldset><legend>Pass duration</legend><div class="punches">
+<label><input type="radio" name="duration" value="2"><b>2</b><span>hours</span></label>
+<label><input type="radio" name="duration" value="24" checked><b>24</b><span>hours</span></label>
+<label><input type="radio" name="duration" value="168"><b>7</b><span>days</span></label>
+</div></fieldset><div class="printer" aria-hidden="true"><span class="rivet"></span> NIGHT DESK <span class="rivet"></span></div>
+<div class="clip"><div class="ticket"><p class="eyebrow">GUEST PASS / DRAFT</p><p>Expires <time id="expiry"></time></p><p class="zone" id="duration"></p></div></div>
+</div><div class="shuttle"><output role="status" class="sr"></output><span class="issue">Sample issue: 22 Dec 2026, 21:30 UTC</span><button type="button" id="undo" disabled>Undo</button><button type="reset">Reset</button></div></form>
+<p class="fine">A local preview only. No invitation is sent and no access is granted.</p>
+</main></body></html>
