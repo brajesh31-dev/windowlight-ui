@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/windowlight-ui",
+  "version": "0.1.0",
+  "description": "Windowlight UI standalone demos and static assets",
+  "license": "MIT",
+  "repository": "https://github.com/brajesh31-dev/windowlight-ui",
+  "files": ["index.html", "quiet-hours", "lantern-channel", "door-note", "docs", "NOTICE.md"],
+  "publishConfig": {"access": "public"}
+}
