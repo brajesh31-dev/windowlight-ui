@@ -11,8 +11,9 @@ A street after dark, built as independent web controls. Each component's images 
 [Gallery on GitHub Pages](https://brajesh31-dev.github.io/windowlight-ui/) · [Install guide](docs/install.md) · [Choreography](docs/choreography.md)
 
 | 04 | [Hall Pass](hall-pass/) | Preview an exact guest invitation expiry with a reversible printed ticket. |
+| 05 | [Letter Slot](letter-slot/) | Collect validated local attachments with reversible removal. |
 
-The first four components begin a 24-component kit. The demos do not send notifications or change device settings.
+The first five components begin a 24-component kit. The demos do not send notifications or change device settings.
 
 ## Run locally
 
