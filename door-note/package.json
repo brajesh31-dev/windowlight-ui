@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/windowlight-door-note",
+  "version": "0.1.0",
+  "description": "Door Note standalone Windowlight preview",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "door-note"
+  },
+  "files": [
+    "index.html",
+    "*.js",
+    "*.css",
+    "*.webp"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
