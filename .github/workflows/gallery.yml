@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/
-          cp -R quiet-hours lantern-channel door-note docs _site/
+          cp -R quiet-hours lantern-channel door-note hall-pass docs _site/
       - name: Upload the tested gallery
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
