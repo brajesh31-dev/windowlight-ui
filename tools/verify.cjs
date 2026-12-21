@@ -28,7 +28,13 @@ const args=process.env.CHROMIUM_DIR ? ['--no-sandbox','--disable-dev-shm-usage']
  await p.getByRole('button',{name:'Undo'}).click();assert.equal(await expiry.getAttribute('datetime'),'2026-12-29T21:30:00.000Z');
  await p.getByRole('radio',{name:/2 hours/}).check();assert.equal(await expiry.getAttribute('datetime'),'2026-12-22T23:30:00.000Z');
  await p.getByRole('button',{name:'Reset'}).click();assert.equal(await expiry.getAttribute('datetime'),'2026-12-23T21:30:00.000Z');assert(!(await p.getByRole('button',{name:'Undo'}).isEnabled()));
- for(const width of [320,390]){await p.setViewportSize({width,height:780});await p.emulateMedia({reducedMotion:'reduce'});for(const slug of ['quiet-hours','lantern-channel','door-note','hall-pass']){await go(slug);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+slug+' @ '+width);}}
- assert.deepEqual(errs,[]);console.log('Verified Quiet Hours, Lantern Channels, Door Note and Hall Pass in Chromium, including reverse, reset, keyboard, cancellation, focus and both mobile widths.');
+ await go('letter-slot');const f=p.locator('#files'),q5=p.locator('#queue');
+ const letter=(name,content)=>({name,mimeType:'text/markdown',buffer:Buffer.from(content)});
+ await f.setInputFiles([letter('visit.md','Notes'),letter('reject.exe','invalid')]);await q5.locator('li').first().waitFor({timeout:3000}).catch(e=>{console.error(errs);throw e});assert.equal(await q5.locator('li').count(),1);assert.match(await p.locator('#line').textContent(),/unsupported type/);
+ await f.setInputFiles([letter('invoice.pdf','%PDF valid in this filename-and-size demo'),letter('brief.md','Brief'),letter('extra.md','Extra')]);assert.equal(await q5.locator('li').count(),3);assert.match(await p.locator('#line').textContent(),/tray is full/);
+ await p.getByRole('button',{name:'Remove invoice.pdf'}).click();assert.equal(await q5.locator('li').count(),2);await p.getByRole('button',{name:'Undo removal'}).click();assert.deepEqual(await q5.locator('li span').allTextContents(),['visit.md','invoice.pdf','brief.md']);assert(await p.getByRole('button',{name:'Remove invoice.pdf'}).evaluate(el=>el===document.activeElement));
+ await go('letter-slot');const dt=await p.evaluateHandle(()=>{const t=new DataTransfer();t.items.add(new File(['local draft'],'dropped.md',{type:'text/markdown'}));return t;});await p.locator('#slot').dispatchEvent('drop',{dataTransfer:dt});assert.deepEqual(await q5.locator('li span').allTextContents(),['dropped.md']);await dt.dispose();
+ for(const width of [320,390]){await p.setViewportSize({width,height:780});await p.emulateMedia({reducedMotion:'reduce'});for(const slug of ['quiet-hours','lantern-channel','door-note','hall-pass','letter-slot']){await go(slug);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+slug+' @ '+width);}}
+ assert.deepEqual(errs,[]);console.log('Verified Quiet Hours, Lantern Channels, Door Note, Hall Pass and Letter Slot in Chromium, including reverse, reset, keyboard, cancellation, focus and both mobile widths.');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
