@@ -14,7 +14,7 @@ import sys
 inst,root=map(Path,sys.argv[1:])
 for bundle,asset in [('quiet-hours','street.webp'),('lantern-channel','lantern-bays.webp'),('door-note','doorway.webp')]:
  for package in [inst/f'windowlight-{bundle}',inst/'windowlight-ui'/bundle]:
-  for file in ('index.html',f'{bundle}.js',f'{bundle}.css',asset):
+  for file in ('index.html',f'{bundle}.js',f'{bundle}.css',asset,*({'lantern-channel':('lantern.webp',),'door-note':('door-leaf.webp',)}.get(bundle,()))):
    assert (package/file).read_bytes()==(root/bundle/file).read_bytes(),(package,file)
 assert (inst/'windowlight-ui'/'index.html').is_file()
 print('Verified three individual and one full-kit clean npm installs, with matching demo and artwork bytes.')
