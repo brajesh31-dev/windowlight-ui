@@ -10,4 +10,6 @@ Windowlight uses warm lamplight, indigo shadows, and quiet metal or wood accents
 
 - **Letter Slot:** The slot lifts on a file drag. It draws an envelope through the opening only on a valid selection; a blocked file shakes the brass mount and shows the reason. Remove and Undo update the actual local queue. The animation never claims an upload took place.
 
+- **Streetlight Proof:** A sign displays the actual opaque color pair. The beam brightens around it at the normal-text threshold without changing colors inside the sign. The calculation checks the unrounded ratio against 4.5:1 and 3:1, from [WCAG 2.2 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). Swap preserves the ratio, Undo restores the prior pair, and invalid input preserves the last valid sign.
+
 Test at 320 and 390 pixels, desktop, keyboard, reversed actions, and reduced motion. Capture from the browser before calling anything live.
