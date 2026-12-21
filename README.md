@@ -12,8 +12,9 @@ A street after dark, built as independent web controls. Each component's images 
 
 | 04 | [Hall Pass](hall-pass/) | Preview an exact guest invitation expiry with a reversible printed ticket. |
 | 05 | [Letter Slot](letter-slot/) | Collect validated local attachments with reversible removal. |
+| 06 | [Streetlight Proof](streetlight-proof/) | Preview legibility and test a solid sRGB color pair. |
 
-The first five components begin a 24-component kit. The demos do not send notifications or change device settings.
+The first six components begin a 24-component kit. The demos do not send notifications or change device settings.
 
 ## Run locally
 
