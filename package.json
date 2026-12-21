@@ -4,6 +4,16 @@
   "description": "Windowlight UI standalone demos and static assets",
   "license": "MIT",
   "repository": "https://github.com/brajesh31-dev/windowlight-ui",
-  "files": ["index.html", "quiet-hours", "lantern-channel", "door-note", "docs", "NOTICE.md"],
-  "publishConfig": {"access": "public"}
+  "files": [
+    "index.html",
+    "quiet-hours",
+    "lantern-channel",
+    "door-note",
+    "hall-pass",
+    "docs",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
