@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-parcel-shelf",
+  "version": "0.1.0",
+  "description": "Reorder deliveries by drag or keyboard with Undo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "parcel-shelf"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
