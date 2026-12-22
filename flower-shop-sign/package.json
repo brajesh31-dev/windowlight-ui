@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-flower-shop-sign",
+  "version": "0.1.0",
+  "description": "Switch between opening states and edit return time.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "flower-shop-sign"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
