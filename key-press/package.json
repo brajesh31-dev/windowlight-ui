@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-key-press",
+  "version": "0.1.0",
+  "description": "Copy a pickup code with a truthful manual fallback.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "key-press"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
