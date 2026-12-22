@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "quiet-hours",
+    "title": "Quiet Hours",
+    "description": "Set when notifications go quiet and watch street shutters respond.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-quiet-hours"
+  },
+  {
+    "slug": "lantern-channel",
+    "title": "Lantern Channels",
+    "description": "Choose notification channels independently.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-lantern-channel"
+  },
+  {
+    "slug": "door-note",
+    "title": "Door Note",
+    "description": "Open and close a door to reveal access information.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-door-note"
+  },
+  {
+    "slug": "hall-pass",
+    "title": "Hall Pass",
+    "description": "Adjust a guest invitation expiry in either direction.",
+    "version": "0.2.0",
+    "name": "@brajesh31-dev/windowlight-hall-pass"
+  },
+  {
+    "slug": "letter-slot",
+    "title": "Letter Slot",
+    "description": "Collect and validate local attachments with undo.",
+    "version": "0.2.0",
+    "name": "@brajesh31-dev/windowlight-letter-slot"
+  },
+  {
+    "slug": "streetlight-proof",
+    "title": "Streetlight Proof",
+    "description": "Evaluate exact text contrast between selected solid colors.",
+    "version": "0.2.0",
+    "name": "@brajesh31-dev/windowlight-streetlight-proof"
+  },
+  {
+    "slug": "key-press",
+    "title": "Key Press",
+    "description": "Copy a pickup code with a truthful manual fallback.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-key-press"
+  },
+  {
+    "slug": "borrowing-board",
+    "title": "Borrowing Board",
+    "description": "Select dates with unavailable-day handling.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-borrowing-board"
+  },
+  {
+    "slug": "parcel-shelf",
+    "title": "Parcel Shelf",
+    "description": "Reorder deliveries by drag or keyboard with Undo.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-parcel-shelf"
+  },
+  {
+    "slug": "notice-printer",
+    "title": "Notice Printer",
+    "description": "Edit, save, restore and print a local notice.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-notice-printer"
+  },
+  {
+    "slug": "courtyard-directory",
+    "title": "Courtyard Directory",
+    "description": "Filter places, keeping markers and list in sync.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-courtyard-directory"
+  },
+  {
+    "slug": "bakers-till",
+    "title": "Baker\u2019s Till",
+    "description": "Adjust stock-limited quantities and exact totals.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-bakers-till"
+  },
+  {
+    "slug": "restoration-reveal",
+    "title": "Restoration Reveal",
+    "description": "Reveal and compare before-and-after artwork.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-restoration-reveal"
+  },
+  {
+    "slug": "reading-ribbon",
+    "title": "Reading Ribbon",
+    "description": "Bookmark books in a local saved collection.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-reading-ribbon"
+  },
+  {
+    "slug": "flower-shop-sign",
+    "title": "Flower Shop Sign",
+    "description": "Switch between opening states and edit return time.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-flower-shop-sign"
+  },
+  {
+    "slug": "inspection-stamp",
+    "title": "Inspection Stamp",
+    "description": "Check all criteria before stamping the result.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-inspection-stamp"
+  },
+  {
+    "slug": "message-rail",
+    "title": "Message Rail",
+    "description": "Read, archive and restore local notices.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-message-rail"
+  },
+  {
+    "slug": "tailors-measure",
+    "title": "Tailor\u2019s Measure",
+    "description": "Estimate sample fabric requirements and price.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-tailors-measure"
+  },
+  {
+    "slug": "watchmakers-loupe",
+    "title": "Watchmaker\u2019s Loupe",
+    "description": "Pan and magnify real artwork with cancellation.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-watchmakers-loupe"
+  },
+  {
+    "slug": "world-clock-counter",
+    "title": "World Clock Counter",
+    "description": "Convert local dates and times between time zones.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-world-clock-counter"
+  },
+  {
+    "slug": "stationers-label-rack",
+    "title": "Stationer\u2019s Label Rack",
+    "description": "Add, remove and deduplicate collection labels.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-stationers-label-rack"
+  },
+  {
+    "slug": "appointment-rail",
+    "title": "Bicycle Workshop Appointment Rail",
+    "description": "Choose a visit that fits the complete sample interval.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-appointment-rail"
+  },
+  {
+    "slug": "passphrase-gauge",
+    "title": "Locksmith\u2019s Passphrase Gauge",
+    "description": "Check explicit sample phrase rules and reveal state locally.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-passphrase-gauge"
+  },
+  {
+    "slug": "page-rail",
+    "title": "Printer\u2019s Page Rail",
+    "description": "Select page ranges and calculate printed sheets.",
+    "version": "0.1.0",
+    "name": "@brajesh31-dev/windowlight-page-rail"
+  }
+]
