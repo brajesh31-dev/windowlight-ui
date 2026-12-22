@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-tailors-measure",
+  "version": "0.1.0",
+  "description": "Estimate sample fabric requirements and price.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "tailors-measure"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
