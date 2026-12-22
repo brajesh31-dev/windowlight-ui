@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-notice-printer",
+  "version": "0.1.0",
+  "description": "Edit, save, restore and print a local notice.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "notice-printer"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
