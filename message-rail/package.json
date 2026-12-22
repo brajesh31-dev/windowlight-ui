@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-message-rail",
+  "version": "0.1.0",
+  "description": "Read, archive and restore local notices.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "message-rail"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
