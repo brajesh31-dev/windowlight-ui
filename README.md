@@ -1,23 +1,47 @@
 # Windowlight UI
 
-A street after dark, built as independent web controls. Each component's images and motion explain the state instead of hiding it behind an effect.
+24 illustrated and independently installable browser-native controls, united by a neighborhood art direction. Each control has keyboard and responsive interaction, original WebP assets, and a static demo.
 
-| # | Demo | Purpose |
-|---|---|---|
-| 01 | [Quiet Hours](quiet-hours/) | Set the start of a quiet schedule. Twenty shutters close or reopen on the same path. |
-| 02 | [Lantern Channels](lantern-channel/) | Choose notification channels independently. Switches are real checkboxes. |
-| 03 | [Door Note](door-note/) | Open a door to reveal arrival details. Escape closes it and restores focus. |
+## Local preview
 
-[Gallery on GitHub Pages](https://brajesh31-dev.github.io/windowlight-ui/) · [Install guide](docs/install.md) · [Choreography](docs/choreography.md)
+Serve this directory using a local static HTTP server and open index.html. The candidate release is not represented as published.
 
-| 04 | [Hall Pass](hall-pass/) | Preview an exact guest invitation expiry with a reversible printed ticket. |
-| 05 | [Letter Slot](letter-slot/) | Collect validated local attachments with reversible removal. |
-| 06 | [Streetlight Proof](streetlight-proof/) | Preview legibility and test a solid sRGB color pair. |
+## Installation
 
-The first six components begin a 24-component kit. The demos do not send notifications or change device settings.
+# Install Windowlight UI
 
-## Run locally
+Candidate package set: 24 components and one umbrella. Public registry commands work only after publication is approved. Use the corresponding local package tarballs before publication.
 
-Use `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. For verification, install Playwright 1.56.0 in your test environment, install its Chromium browser, and run `node tools/verify.cjs`. Run `bash tools/verify-pack.sh` for the clean-install audit.
+| Component | Package command |
+|---|---|
+| Quiet Hours | `npm i @brajesh31-dev/windowlight-quiet-hours` |
+| Lantern Channels | `npm i @brajesh31-dev/windowlight-lantern-channel` |
+| Door Note | `npm i @brajesh31-dev/windowlight-door-note` |
+| Hall Pass | `npm i @brajesh31-dev/windowlight-hall-pass` |
+| Letter Slot | `npm i @brajesh31-dev/windowlight-letter-slot` |
+| Streetlight Proof | `npm i @brajesh31-dev/windowlight-streetlight-proof` |
+| Key Press | `npm i @brajesh31-dev/windowlight-key-press` |
+| Borrowing Board | `npm i @brajesh31-dev/windowlight-borrowing-board` |
+| Parcel Shelf | `npm i @brajesh31-dev/windowlight-parcel-shelf` |
+| Notice Printer | `npm i @brajesh31-dev/windowlight-notice-printer` |
+| Courtyard Directory | `npm i @brajesh31-dev/windowlight-courtyard-directory` |
+| Baker’s Till | `npm i @brajesh31-dev/windowlight-bakers-till` |
+| Restoration Reveal | `npm i @brajesh31-dev/windowlight-restoration-reveal` |
+| Reading Ribbon | `npm i @brajesh31-dev/windowlight-reading-ribbon` |
+| Flower Shop Sign | `npm i @brajesh31-dev/windowlight-flower-shop-sign` |
+| Inspection Stamp | `npm i @brajesh31-dev/windowlight-inspection-stamp` |
+| Message Rail | `npm i @brajesh31-dev/windowlight-message-rail` |
+| Tailor’s Measure | `npm i @brajesh31-dev/windowlight-tailors-measure` |
+| Watchmaker’s Loupe | `npm i @brajesh31-dev/windowlight-watchmakers-loupe` |
+| World Clock Counter | `npm i @brajesh31-dev/windowlight-world-clock-counter` |
+| Stationer’s Label Rack | `npm i @brajesh31-dev/windowlight-stationers-label-rack` |
+| Bicycle Workshop Appointment Rail | `npm i @brajesh31-dev/windowlight-appointment-rail` |
+| Locksmith’s Passphrase Gauge | `npm i @brajesh31-dev/windowlight-passphrase-gauge` |
+| Printer’s Page Rail | `npm i @brajesh31-dev/windowlight-page-rail` |
+| Full kit | `npm i @brajesh31-dev/windowlight-ui` |
 
-Code: MIT. See [NOTICE.md](NOTICE.md) for artwork and sound provenance.
+Each is a static browser-native component. Serve the entire directory, or copy the HTML, JS, CSS and WebP assets together.
+
+## License
+
+MIT. See LICENSE and NOTICE.md.
