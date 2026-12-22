@@ -1,15 +1,33 @@
-# Install Windowlight
+# Install Windowlight UI
 
-These packages are **not published on npm**. Use the local commands below now, and use the short registry forms only after publication.
+Candidate package set: 24 components and one umbrella. Public registry commands work only after publication is approved. Use the corresponding local package tarballs before publication.
 
-| Component | Registry command (after publication) | Local |
-|---|---|---|
-| Quiet Hours | `npm i @brajesh31-dev/windowlight-quiet-hours` | `npm i ./quiet-hours` |
-| Lantern Channels | `npm i @brajesh31-dev/windowlight-lantern-channel` | `npm i ./lantern-channel` |
-| Door Note | `npm i @brajesh31-dev/windowlight-door-note` | `npm i ./door-note` |
-| Hall Pass | `npm i @brajesh31-dev/windowlight-hall-pass` | `npm i ./hall-pass` |
-| Letter Slot | `npm i @brajesh31-dev/windowlight-letter-slot` | `npm i ./letter-slot` |
-| Streetlight Proof | `npm i @brajesh31-dev/windowlight-streetlight-proof` | `npm i ./streetlight-proof` |
-| Full kit | `npm i @brajesh31-dev/windowlight-ui` | `npm i .` from a separate consumer using the repo directory |
+| Component | Package command |
+|---|---|
+| Quiet Hours | `npm i @brajesh31-dev/windowlight-quiet-hours` |
+| Lantern Channels | `npm i @brajesh31-dev/windowlight-lantern-channel` |
+| Door Note | `npm i @brajesh31-dev/windowlight-door-note` |
+| Hall Pass | `npm i @brajesh31-dev/windowlight-hall-pass` |
+| Letter Slot | `npm i @brajesh31-dev/windowlight-letter-slot` |
+| Streetlight Proof | `npm i @brajesh31-dev/windowlight-streetlight-proof` |
+| Key Press | `npm i @brajesh31-dev/windowlight-key-press` |
+| Borrowing Board | `npm i @brajesh31-dev/windowlight-borrowing-board` |
+| Parcel Shelf | `npm i @brajesh31-dev/windowlight-parcel-shelf` |
+| Notice Printer | `npm i @brajesh31-dev/windowlight-notice-printer` |
+| Courtyard Directory | `npm i @brajesh31-dev/windowlight-courtyard-directory` |
+| Baker’s Till | `npm i @brajesh31-dev/windowlight-bakers-till` |
+| Restoration Reveal | `npm i @brajesh31-dev/windowlight-restoration-reveal` |
+| Reading Ribbon | `npm i @brajesh31-dev/windowlight-reading-ribbon` |
+| Flower Shop Sign | `npm i @brajesh31-dev/windowlight-flower-shop-sign` |
+| Inspection Stamp | `npm i @brajesh31-dev/windowlight-inspection-stamp` |
+| Message Rail | `npm i @brajesh31-dev/windowlight-message-rail` |
+| Tailor’s Measure | `npm i @brajesh31-dev/windowlight-tailors-measure` |
+| Watchmaker’s Loupe | `npm i @brajesh31-dev/windowlight-watchmakers-loupe` |
+| World Clock Counter | `npm i @brajesh31-dev/windowlight-world-clock-counter` |
+| Stationer’s Label Rack | `npm i @brajesh31-dev/windowlight-stationers-label-rack` |
+| Bicycle Workshop Appointment Rail | `npm i @brajesh31-dev/windowlight-appointment-rail` |
+| Locksmith’s Passphrase Gauge | `npm i @brajesh31-dev/windowlight-passphrase-gauge` |
+| Printer’s Page Rail | `npm i @brajesh31-dev/windowlight-page-rail` |
+| Full kit | `npm i @brajesh31-dev/windowlight-ui` |
 
-Run the local path commands in a consumer project, replacing the path with the actual checkout path if needed. Serve or copy the package directory as a unit into your static assets: the demo references its own JS, CSS and WebP by relative URL. For the umbrella package open the root index, or choose one of the six component directories directly. These are self-contained HTML controls, not a React library. No external media fetch is required.
+Each is a static browser-native component. Serve the entire directory, or copy the HTML, JS, CSS and WebP assets together.
