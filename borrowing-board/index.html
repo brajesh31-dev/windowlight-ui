@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrowing Board · Windowlight UI</title>
+<link rel="stylesheet" href="component.css">
+<main><header><div><div class="eyebrow">Windowlight UI · 08</div><h1>Borrowing Board</h1></div><div class="sub">Select a lending window</div></header>
+<div class="scene"><section class="ledger" aria-labelledby="month">
+  <header><div><div class="eyebrow">No. 32 · Tool Library</div><h2 id="month">January 2027</h2></div><span class="item">Garden shears</span></header>
+  <table class="calendar" aria-labelledby="month" aria-describedby="instructions">
+    <thead><tr><th scope="col" abbr="Monday">Mon</th><th scope="col" abbr="Tuesday">Tue</th><th scope="col" abbr="Wednesday">Wed</th><th scope="col" abbr="Thursday">Thu</th><th scope="col" abbr="Friday">Fri</th><th scope="col" abbr="Saturday">Sat</th><th scope="col" abbr="Sunday">Sun</th></tr></thead>
+    <tbody id="days"></tbody>
+  </table>
+  <p class="legend">Unavailable</p>
+  <div class="footer"><p id="status" role="status">Choose a pickup date.</p><button id="clear" type="button" disabled>Clear dates</button></div>
+</section></div><p id="instructions" class="tagline">Pick a start and an end date. Arrow keys move between dates. Escape clears the selection. This demo doesn’t reserve anything.</p></main>
+<script src="component.js"></script></html>
