@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-bakers-till",
+  "version": "0.1.0",
+  "description": "Adjust stock-limited quantities and exact totals.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "bakers-till"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
