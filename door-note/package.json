@@ -9,10 +9,13 @@
     "directory": "door-note"
   },
   "files": [
-    "index.html",
-    "*.js",
     "*.css",
-    "*.webp"
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
   ],
   "publishConfig": {
     "access": "public"
