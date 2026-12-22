@@ -1,12 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Letter Slot / Windowlight UI</title><link rel="stylesheet" href="./letter-slot.css"><script defer src="./letter-slot.js"></script></head><body><main>
-<p class="eyebrow">WINDOWLIGHT UI / 05</p><h1>Letter Slot</h1><p>Collect up to three PDF or Markdown attachments. Files stay in this demo.</p>
-<section class="plate" id="slot" aria-label="File drop target">
-  <div class="metal"><span class="mouth"><i class="flap"></i><span class="envelope"></span></span></div>
-  <button type="button" id="pick">Choose attachments</button>
-  <input type="file" id="files" accept=".pdf,.md,.markdown,application/pdf,text/markdown" multiple hidden>
-  <span class="cap" aria-hidden="true">DROP PDF OR MARKDOWN</span>
-</section>
-<p id="line" role="status">No attachments. Maximum 2 MiB each.</p>
-<ul id="queue" aria-label="Selected attachments"></ul>
-<button type="button" id="undo" disabled>Undo removal</button>
-</main></body></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letter Slot · Windowlight UI</title>
+<link rel="stylesheet" href="component.css">
+<main><header><div><div class="over">Windowlight UI · 05</div><h1>Letter Slot</h1></div><div class="rule">PDF, PNG, JPG<br>3 files · 5 MB each</div></header>
+<div class="scene" id="scene">
+ <span class="over number">No. 18 · Front entrance</span><div class="throat" aria-hidden="true"></div>
+ <button type="button" class="slot" id="browse" aria-describedby="usage"><b>Drop or choose files</b></button>
+ <input type="file" id="picker" class="sr" tabindex="-1" aria-hidden="true" multiple accept=".pdf,.png,.jpg,.jpeg">
+ <section class="pocket" aria-labelledby="pocket-title"><h2 id="pocket-title">Inside the door · <span id="count">0 / 3</span></h2><p class="empty" id="empty">Nothing through the slot yet.</p><ol id="files"></ol><button type="button" class="undo" id="undo" hidden>Undo removal</button></section>
+</div><div class="under"><p id="status" role="status">The slot is ready.</p><span id="usage">Files stay in this browser. Nothing is uploaded.</span><button type="button" class="undo" id="sound" aria-pressed="false">Sound off</button></div></main>
+<script src="component.js"></script></html>
