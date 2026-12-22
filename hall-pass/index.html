@@ -1,11 +1,21 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hall Pass / Windowlight UI</title><link rel="stylesheet" href="./hall-pass.css"><script defer src="./hall-pass.js"></script></head><body><main>
-<p class="eyebrow">WINDOWLIGHT UI / 04</p><h1>Hall Pass</h1><p>Preview when a guest invitation would expire before you send it.</p>
-<form><div class="desk"><fieldset><legend>Pass duration</legend><div class="punches">
-<label><input type="radio" name="duration" value="2"><b>2</b><span>hours</span></label>
-<label><input type="radio" name="duration" value="24" checked><b>24</b><span>hours</span></label>
-<label><input type="radio" name="duration" value="168"><b>7</b><span>days</span></label>
-</div></fieldset><div class="printer" aria-hidden="true"><span class="rivet"></span> NIGHT DESK <span class="rivet"></span></div>
-<div class="clip"><div class="ticket"><p class="eyebrow">GUEST PASS / DRAFT</p><p>Expires <time id="expiry"></time></p><p class="zone" id="duration"></p></div></div>
-</div><div class="shuttle"><output role="status" class="sr"></output><span class="issue">Sample issue: 22 Dec 2026, 21:30 UTC</span><button type="button" id="undo" disabled>Undo</button><button type="reset">Reset</button></div></form>
-<p class="fine">A local preview only. No invitation is sent and no access is granted.</p>
-</main></body></html>
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hall Pass · Windowlight UI</title>
+<link rel="stylesheet" href="component.css">
+<main>
+<header><div><div class="kicker">Windowlight UI · 04</div><h1>Hall Pass</h1></div><div class="strap">Visitor access · Duration picker</div></header>
+<div class="scene" id="scene">
+  <div class="address badge">No. 14 · Entry vestibule</div>
+  <div class="lip" aria-hidden="true"></div>
+  <div class="paper-window"><div class="paper" id="paper">
+    <small>Windowlight House</small><strong>Visitor Pass</strong><small id="duration">24 hours</small>
+    <span class="expiry" id="expiry"></span><small class="serial">No. 0014</small>
+  </div></div>
+  <div class="fixture"><label for="duration-control">PASS DURATION</label><input type="range" id="duration-control" min="0" max="2" step="1" value="0"><div class="range-ticks" aria-hidden="true"><span>24H</span><span>2D</span><span>7D</span></div></div>
+</div>
+<div class="help"><p>Pull the pass up or push it back. The brass slider also works with arrow keys.</p><div class="utility"><button id="undo" type="button" disabled>Undo</button><button id="sound" type="button" aria-pressed="false">Sound off</button></div></div>
+<div class="foot">Demo starts at 22 Dec 2026, 18:00 UTC. No invitation is sent and no access is granted.</div>
+<p class="sr" id="live" role="status"></p>
+</main>
+<script src="component.js"></script>
+</html>
