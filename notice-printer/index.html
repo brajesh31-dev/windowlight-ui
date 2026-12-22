@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notice Printer · Windowlight UI</title>
+<link rel="stylesheet" href="component.css">
+<main><header><div><div class="eyebrow">Windowlight UI · 10</div><h1>Notice Printer</h1></div><div class="sub">Write, save, and print a notice</div></header>
+<div class="scene"><form class="press" id="press" aria-label="Neighborhood notice">
+<div class="roller" aria-hidden="true"></div>
+<div class="sheet" id="sheet">
+<div class="eyebrow imprint">No. 41 · Windowlight Press</div>
+<label class="field">Headline<input id="headline" name="headline" maxlength="42" required></label>
+<label class="field">Notice<textarea id="body" name="body" rows="3" maxlength="210" required></textarea></label>
+<span class="mark" id="mark" data-state="sample">Sample notice</span>
+</div>
+<div class="tray"><button type="submit">Save draft</button><button id="restore" type="button" disabled>Restore saved</button><button id="print" type="button">Print notice</button></div>
+<p class="status" id="status" role="status">Edit the paper directly.</p>
+</form></div>
+<p class="note">Drafts are saved only in this browser. Print opens the browser’s usual print dialog.</p>
+<article class="print-sheet" aria-hidden="true"><h2 id="print-title"></h2><p id="print-body"></p></article>
+</main>
+<script src="component.js"></script></html>
