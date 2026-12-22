@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-courtyard-directory",
+  "version": "0.1.0",
+  "description": "Filter places, keeping markers and list in sync.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "courtyard-directory"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
