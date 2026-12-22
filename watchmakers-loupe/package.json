@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-watchmakers-loupe",
+  "version": "0.1.0",
+  "description": "Pan and magnify real artwork with cancellation.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "watchmakers-loupe"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
