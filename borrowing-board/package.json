@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-borrowing-board",
+  "version": "0.1.0",
+  "description": "Select dates with unavailable-day handling.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "borrowing-board"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
