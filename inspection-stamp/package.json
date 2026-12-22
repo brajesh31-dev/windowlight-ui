@@ -1,0 +1,23 @@
+{
+  "name": "@brajesh31-dev/windowlight-inspection-stamp",
+  "version": "0.1.0",
+  "description": "Check all criteria before stamping the result.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/windowlight-ui.git",
+    "directory": "inspection-stamp"
+  },
+  "files": [
+    "*.css",
+    "*.js",
+    "*.webp",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "index.html"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
